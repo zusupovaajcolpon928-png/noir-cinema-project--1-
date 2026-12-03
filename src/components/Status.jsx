@@ -1,0 +1,2 @@
+export function Loading() { return <div className="status">Загружаем данные<span className="loader" /></div>; }
+export function ErrorMessage({ message }) { return <div className="status error">{message || "Не удалось загрузить данные. Проверь подключение и TMDB token."}</div>; }
